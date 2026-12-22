@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" fill="none" aria-hidden="true">
+  <style>
+    .head { transform: translateX(440px); }
+    @media (prefers-reduced-motion: no-preference) {
+      .head { animation: scrub 9s linear infinite; }
+    }
+    @keyframes scrub { from { transform: translateX(-10px); } to { transform: translateX(890px); } }
+  </style>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#8B5CF6"/>
+      <stop offset=".5" stop-color="#FACC15"/>
+      <stop offset=".8" stop-color="#F43F5E"/>
+      <stop offset="1" stop-color="#F43F5E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 14h880" stroke="url(#fade)" stroke-width="1.5"/>
+  <path d="M392 10v8M400 7v14M408 11v6M416 4v20M424 9v10M432 6v16M440 2v24M448 8v12M456 5v18M464 11v6M472 7v14M480 10v8M488 12v4" stroke="url(#fade)" stroke-width="3" stroke-linecap="round"/>
+  <g class="head">
+    <rect x="-1.25" y="3" width="2.5" height="22" rx="1.25" fill="#F8FAFC"/>
+    <circle cx="0" cy="3" r="3" fill="#FACC15"/>
+  </g>
+</svg>

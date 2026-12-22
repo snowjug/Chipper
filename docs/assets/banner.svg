@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="t d">
+  <title id="t">Chipper: find the moment, cut it, caption it, add B-roll</title>
+  <desc id="d">Chipper is an AI clipping agent that turns a long video into vertical short clips with word-by-word captions and automatic B-roll.</desc>
+  <style>
+    .f { font-family: "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .w { fill: #F8FAFC; }
+    .hl { opacity: 0; }
+    .head { transform: translateX(150px); }
+    .broll { opacity: 1; }
+    @media (prefers-reduced-motion: no-preference) {
+      .hl1 { animation: say 3.2s steps(1) infinite; }
+      .hl2 { animation: say 3.2s steps(1) .8s infinite; }
+      .hl3 { animation: say 3.2s steps(1) 1.6s infinite; }
+      .hl4 { animation: say 3.2s steps(1) 2.4s infinite; }
+      .head { animation: scrub 6.4s linear infinite; }
+      .broll { animation: cutaway 6.4s ease-in-out infinite; }
+    }
+    @keyframes say { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes scrub { from { transform: translateX(0); } to { transform: translateX(608px); } }
+    @keyframes cutaway { 0%, 35% { opacity: 0; transform: translateY(8px); } 45%, 80% { opacity: 1; transform: translateY(0); } 90%, 100% { opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07060D"/>
+      <stop offset="0.6" stop-color="#100C1C"/>
+      <stop offset="1" stop-color="#1B1330"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FACC15" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F43F5E" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B2A6B"/>
+      <stop offset="1" stop-color="#141026"/>
+    </linearGradient>
+    <linearGradient id="scene" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
+    <clipPath id="card"><rect width="1280" height="500" rx="26"/></clipPath>
+    <clipPath id="phone"><rect x="944" y="52" width="226" height="396" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="500" fill="url(#bg)"/>
+    <rect width="1280" height="500" fill="url(#dots)"/>
+    <ellipse cx="1060" cy="250" rx="360" ry="300" fill="url(#g2)"/>
+    <ellipse cx="180" cy="60" rx="420" ry="260" fill="url(#g1)"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="498" rx="25" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <text class="f" x="76" y="104" font-size="17" font-weight="700" letter-spacing="5" fill="#FACC15">AI CLIPPING AGENT</text>
+  <text class="f w" x="70" y="218" font-size="128" font-weight="800" letter-spacing="-4">Chipper<tspan fill="#F43F5E">.</tspan></text>
+  <text class="f w" x="76" y="276" font-size="31" font-weight="600">Find the moment. Cut it. Caption it. B-roll it.</text>
+  <text class="f" x="76" y="314" font-size="20" fill="#A8A3BD">Long video in, ready-to-post vertical Shorts out.</text>
+
+  <g class="f" font-size="15" font-weight="600" fill="#F8FAFC" text-anchor="middle">
+    <g fill="#100C1C" stroke-width="1.5">
+      <rect x="76" y="340" width="86" height="34" rx="17" stroke="#22D3EE"/>
+      <rect x="172" y="340" width="92" height="34" rx="17" stroke="#8B5CF6"/>
+      <rect x="274" y="340" width="80" height="34" rx="17" stroke="#FACC15"/>
+      <rect x="364" y="340" width="94" height="34" rx="17" stroke="#F43F5E"/>
+      <rect x="468" y="340" width="100" height="34" rx="17" stroke="#22D3EE"/>
+      <rect x="578" y="340" width="100" height="34" rx="17" stroke="#8B5CF6"/>
+    </g>
+    <text x="119" y="362">Scout</text>
+    <text x="218" y="362">Listen</text>
+    <text x="314" y="362">Pick</text>
+    <text x="411" y="362">Cut 9:16</text>
+    <text x="518" y="362">Caption</text>
+    <text x="628" y="362">B-roll</text>
+  </g>
+
+  <!-- timeline with the selected moment -->
+  <g transform="translate(76 408)">
+    <rect x="0" y="0" width="610" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.04"/>
+    <g stroke="#6B6485" stroke-width="3" stroke-linecap="round">
+      <path d="M12 22v8M20 18v16M28 23v6M36 15v22M44 20v12M52 24v4M60 17v18M68 21v10M76 13v26M84 19v14M92 23v6M100 16v20M108 22v8M116 18v16M124 24v4M132 20v12M140 14v24M148 22v8M156 19v14"/>
+      <path d="M452 22v8M460 19v14M468 24v4M476 17v18M484 21v10M492 15v22M500 23v6M508 20v12M516 24v4M524 18v16M532 22v8M540 16v20M548 23v6M556 19v14M564 21v10M572 24v4M580 18v16M588 22v8M596 20v12"/>
+    </g>
+    <g stroke="#FACC15" stroke-width="3" stroke-linecap="round">
+      <path d="M176 14v24M184 9v34M192 17v18M200 6v40M208 12v28M216 19v14M224 8v36M232 4v44M240 13v26M248 18v16M256 7v38M264 11v30M272 3v46M280 15v22M288 9v34M296 19v14M304 6v40M312 12v28M320 16v20M328 5v42M336 10v32M344 18v16M352 8v36M360 14v24M368 4v44M376 17v18M384 11v30M392 7v38M400 15v22M408 19v14M416 9v34M424 13v26M432 17v18"/>
+    </g>
+    <rect x="168" y="1" width="272" height="50" rx="8" fill="#FACC15" fill-opacity="0.08" stroke="#FACC15" stroke-width="2"/>
+    <rect class="head" x="0" y="-4" width="2.5" height="60" fill="#F8FAFC"/>
+  </g>
+
+  <!-- phone preview -->
+  <rect x="936" y="44" width="242" height="412" rx="32" fill="#06050B" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <g clip-path="url(#phone)">
+    <rect x="944" y="52" width="226" height="396" fill="url(#screen)"/>
+    <circle cx="1057" cy="176" r="44" fill="#F8D4B4"/>
+    <path d="M986 300c6-56 36-78 71-78s65 22 71 78z" fill="#F43F5E"/>
+    <g class="broll">
+      <rect x="958" y="70" width="198" height="124" rx="14" fill="url(#scene)"/>
+      <circle cx="1122" cy="100" r="14" fill="#FDE68A"/>
+      <path d="M958 180l48-50 34 34 30-26 86 56z" fill="#0F172A" fill-opacity="0.55"/>
+      <text class="f" x="968" y="90" font-size="11" font-weight="800" letter-spacing="2" fill="#0F172A">B-ROLL</text>
+    </g>
+  </g>
+  <g class="f" font-size="24" font-weight="900" text-anchor="middle" stroke="#000000" stroke-width="5" paint-order="stroke">
+    <text x="1033" y="346" fill="#FFFFFF">NO</text>
+    <text x="1088" y="346" fill="#FFFFFF">WAY</text>
+    <text x="1033" y="378" fill="#FFFFFF">HE</text>
+    <text x="1083" y="378" fill="#FFFFFF">DID</text>
+    <g fill="#FACC15">
+      <text class="hl hl1" x="1033" y="346">NO</text>
+      <text class="hl hl2" x="1088" y="346">WAY</text>
+      <text class="hl hl3" x="1033" y="378">HE</text>
+      <text class="hl hl4" x="1083" y="378">DID</text>
+    </g>
+  </g>
+  <rect x="1022" y="58" width="70" height="14" rx="7" fill="#06050B"/>
+
+  <!-- cut marks -->
+  <g stroke="#F43F5E" stroke-width="2.5" stroke-dasharray="7 9" fill="none" opacity="0.8">
+    <path d="M760 92C830 92 850 250 920 250"/>
+    <path d="M760 408C830 408 850 250 920 250"/>
+  </g>
+  <g transform="translate(838 224)" fill="none" stroke="#F8FAFC" stroke-width="3.5" stroke-linecap="round">
+    <circle cx="10" cy="10" r="8"/>
+    <circle cx="10" cy="42" r="8"/>
+    <path d="M17 15l30 24M17 37l30-24"/>
+  </g>
+</svg>

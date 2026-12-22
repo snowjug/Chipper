@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# videos, models and run outputs never go into git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+runs/
+chipper-runs/
+broll/
+models/
