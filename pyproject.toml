@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chipper"
+version = "0.1.0"
+description = "AI clipping agent: finds the moment, cuts it to 9:16, captions it and adds B-roll."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "yt-dlp[default]>=2025.11.12",
+    "faster-whisper>=1.1.0",
+    "imageio-ffmpeg>=0.6.0",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.10,<5",  # 5.x dropped the Haar face detector
+    "requests>=2.32",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+chipper = "chipper.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/chipper"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["render: renders real video with FFmpeg (slower)"]

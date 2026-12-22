@@ -9,6 +9,8 @@ build/
 dist/
 .pytest_cache/
 .ruff_cache/
+# local lock files can pin private package mirrors
+uv.lock
 
 # videos, models and run outputs never go into git
 *.mp4
